@@ -42,14 +42,11 @@ Checking 200 products by eye is slow and easy to get wrong. Running out of stock
 6. `Inventory_Data`: the main product table
 7. `Supplier_Master`: supplier details
 8. `Product_Master`: product reference prices
-9. `Lists`: category list used by the dropdown
-10. `Data_Issues_Log`: errors I added and how I fixed them
-11. `Data_Dictionary`: what each column means
-12. `Formula_Log`: the formulas I used
-13. `Answer_Key`: a reference copy I used to check my formulas
+9. `Data_Dictionary`: what each column means
+10. `Formula_Log`: the formulas I used
 
 ## The data
-The 200 products are synthetic, generated for this project. They are not real company data. I added some mistakes on purpose (duplicate rows, extra spaces, wrong capital letters) so I could practise cleaning. I lost the original uncleaned file, so only the cleaned workbook is here. The `Data_Issues_Log` sheet and the report show what was fixed and the counts before and after.
+The 200 products are synthetic, generated for this project. They are not real company data. I added some mistakes on purpose (duplicate rows, extra spaces, wrong capital letters) so I could practise cleaning. I lost the original uncleaned file, so only the cleaned workbook is here. The report show what was fixed and the counts before and after.
 
 ## Files
 - [Workbook](excel/inventory_stock_monitor.xlsx)
