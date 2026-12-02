@@ -17,7 +17,7 @@ Checking 200 products by eye is slow and easy to get wrong. Running out of stock
 - Personal Care has 22 of 24 products on alert (92%) and Electronics has 25 of 35 (71%).
 - Placing all 73 orders needs about ₹30.26 lakh. Electronics is 66% of that (₹19.91 lakh). Personal Care has the highest alert rate but needs only 10% (₹3.03 lakh).
 - Delta Retail Partners and Indigo Industrial Supply make up 54% of the order budget, and both have long delivery times (7 and 8 days).
-- Jasmine General Trading has the most alerts of any supplier (10).
+- Delta Retail Partners, the largest order, to call first.
 - Grocery and Stationery hold about 67% of all units but only about 37% of the stock value.
 - Stock value is about ₹95.73 lakh today and would be about ₹1.26 crore after these orders arrive.
 
